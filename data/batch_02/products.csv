@@ -1,0 +1,12 @@
+product_id,sku,product_name,category,price_cents,cost_cents,is_active,updated_at
+P-1022,TH-FOO-1022,Wool Socks 3pk,Footwear,2200,1587,true,2026-12-05 09:00:00
+P-1033,TH-COO-1033,Water Filter,Cooking,5500,2492,true,2026-12-05 09:00:00
+P-1016,TH-PAC-1016,Summit Sack 18L,Packs,5400,3524,true,2026-12-05 09:00:00
+P-1003,TH-TEN-1003,Ultralight Bivy,Tents,21600,8429,true,2026-12-05 09:00:00
+P-1006,TH-SLE-1006,Down Bag 20F,Sleeping,27900,17845,true,2026-12-05 09:00:00
+P-1024,TH-APP-1024,Fleece Midlayer,Apparel,10800,4131,true,2026-12-05 09:00:00
+P-1042,TH-NAV-1042,Trekking Poles,Navigation,14100,5043,true,2026-12-05 09:00:00
+P-1040,TH-NAV-1040,Headlamp 400lm,Navigation,4100,2540,true,2026-12-05 09:00:00
+P-1004,TH-TEN-1004,Basecamp 6P Tent,Tents,69900,30306,false,2026-12-08 09:00:00
+P-2009,TH-PAC-NEW9,Packraft Solo,Packs,64900,35695,true,2026-12-10 09:00:00
+P-2010,TH-NAV-NEW10,Avalanche Beacon,Navigation,37900,20845,true,2026-12-10 09:00:00
