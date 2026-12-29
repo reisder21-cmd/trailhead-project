@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: trailhead # this is the name to use when sourcing this file
+    database: TRAILHEAD_RAW
+    schema: TRAILHEAD
+    tables:
+      - name: customers
+        description: One row per customer per export. Can contain duplicates.
+      - name: products
+        description: products per export
+      - name: orders
+        description: orders per customer
+      - name: order_items
+        description: products in an order
+      - name: payments
+        description: payment attempt on orders
+      - name: web_events
+        description: website events information
