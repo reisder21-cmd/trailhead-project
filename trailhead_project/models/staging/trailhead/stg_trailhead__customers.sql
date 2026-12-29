@@ -18,6 +18,10 @@ cleaned as (
         updated_at::timestamp_ntz AS updated_at,
         _loaded_at
     FROM source
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY customer_id
+        ORDER BY updated_at DESC, _loaded_at DESC
+    ) = 1
 )
 
 SELECT * from cleaned
