@@ -7,3 +7,10 @@ models:
         data_tests:
           - unique
           - not_null
+      - name: state_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('state_codes')
+                field: state_code
