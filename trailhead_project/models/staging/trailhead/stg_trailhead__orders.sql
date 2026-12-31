@@ -9,7 +9,7 @@ cleaned AS (
         order_ts::timestamp_ntz AS ordered_at,
         UPPER(TRIM(status)) AS status,
         shipping_cents::integer AS shipping_cents,
-        (shipping_cents::integer/100)::number(10, 2) AS dollars,
+        {{ cents_to_dollars('shipping_cents') }} AS shipping_amount,
         promo_code,
         updated_at::timestamp_ntz AS updated_at,
         _loaded_at
