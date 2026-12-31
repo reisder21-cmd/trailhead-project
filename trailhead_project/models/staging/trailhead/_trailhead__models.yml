@@ -14,3 +14,23 @@ models:
               arguments:
                 to: ref('state_codes')
                 field: state_code
+  - name: stg_trailhead__orders
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['DELIVERED','CANCELLED','RETURNED','SHIPPED','PROCESSING','PLACED']
+      - name: customer_id
+        data_tests:
+          - relationships:
+            # ~25 guest-checkout orders user customer ids 9000+ that aren't in customer export
+              arguments:
+                to: ref('stg_trailhead__customers')
+                field: customer_id
+              config:
+                severity: warn
